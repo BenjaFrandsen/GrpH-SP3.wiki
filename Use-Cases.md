@@ -8,8 +8,7 @@
 
 ---
 
-## UC2 UserHandler
-
+## UC2 Login
 **Main flow:**
 1. A prompt is shown with two options: *Login* or *Create user*.
 2. If **Login** is selected, the system prompts for a username and a password. If they match a User, the system sets the current user.
