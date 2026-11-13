@@ -26,12 +26,12 @@ Vi laver i første omgang ikke nogen grafisk brugergrænseflade til systemet, me
 
 Der er følgende krav til systemet:
 
-### Startmenu (tekst)
+### Startmenu
 Brugeren kan vælge mellem at:
 - Oprette sig som bruger
 - Logge sig ind som bruger
 
-### Hovedmenu (tekst)
+### Hovedmenu
 Brugeren kan vælge mellem at:
 - Søge efter en bestemt film
 - Søge alle film i en kategori
